@@ -244,10 +244,6 @@ header ul li:not(:first-of-type) a:hover::before {
 .services .container .text {
     flex: 1;
 }
-.services span.letter {
-    right: 200px;
-    top: -80px;
-}
 .services .content {
     grid-template-columns: repeat(auto-fill,minmax(130px,1fr));
     grid-column-gap: 20px;
@@ -281,13 +277,7 @@ header ul li:not(:first-of-type) a:hover::before {
 @media (max-width:991px) {
     .services .container {
         flex-direction: column;
-    }
-    .services .text {
-        padding-top: var(--padding);
-    }
-    .services span.letter {
-        top: 25px;
-        right:100px;
+        gap: 100px;
     }
 }
 @media (max-width:767px){
@@ -298,9 +288,6 @@ header ul li:not(:first-of-type) a:hover::before {
         translate: 30px 30px;
         max-width: 250px;
     }
-    .services .text {
-        text-align: center;
-    }
     .services .content p::before {
         left: 15px;
     }
@@ -309,10 +296,6 @@ header ul li:not(:first-of-type) a:hover::before {
         grid-column-gap: 20px;
         grid-row-gap: 60px;
         margin-top: 60px;
-    }
-    .services .container .text h3 {
-        margin-left: auto;
-        margin-right: auto;
     }
 }
 /* client */
