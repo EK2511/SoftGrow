@@ -183,7 +183,6 @@ header ul li:not(:first-of-type) a:hover::before {
 .home span.letter {
     top: -85px;
     left: -40px;
-
 }
 @media (max-width:991px){
     .home .container {
@@ -214,6 +213,11 @@ header ul li:not(:first-of-type) a:hover::before {
     }
     .home .text {
         width: unset;
+    }
+    .home span.letter {
+        top: -75px;
+        left: -25px;
+
     }
 }
 /* serv */
@@ -835,6 +839,16 @@ span.letter {
     font-weight: bold;
     position: absolute;
     z-index: -1;
+    top: -135px;
+    left: -50px;
+
+}
+@media (max-width:767px) {
+    span.letter {
+        font-size: 130px;
+        top: -100px;
+        left: -25px;
+    }
 }
 span.letter + h2 {
     letter-spacing: -2px;
@@ -852,10 +866,6 @@ span.letter + h2 {
 }
 .text.special p {
     font-size: 20px;
-}
-span.letter {
-    top: -135px;
-    left: -50px;
 }
 /* animaiton */
 @keyframes up {
