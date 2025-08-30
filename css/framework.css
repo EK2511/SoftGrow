@@ -1,0 +1,141 @@
+/* start variables */
+:root {
+    --main-color:#111111 ;
+    --second-color :#FACC16 ;
+    --main-back :#FCFCFC ;
+    --second-back_color : #2501F9 ;
+    --transition : 0.5s ;
+    --padding : 100px ;
+}
+/* End variables */
+/* font and text */
+.tf_main {
+    font-family: "Old Standard TT", serif;
+}
+.tf_second {
+    font-family: "Poppins", sans-serif;
+}
+.cap_t {
+    text-transform: capitalize;
+}
+.fs-18 {
+    font-size: 18px;
+}
+.lh {
+    line-height: 1.5;
+}
+.t-c {
+    text-align: center;
+}
+/* flex and grid */
+.flex_between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.d-flex {
+    display: flex;
+}
+.flex-1 {
+    flex: 1;
+}
+.flex-g {
+    flex-grow: 1;
+}
+.align-c {
+    align-items: center;
+}
+.flex-wrap {
+    flex-wrap: wrap;
+}
+/* color */
+.color-b {
+    color: var(--main-color);
+}
+.color-y {
+    color: var(--second-color);
+}
+.color-b {
+    color: var(--second-back_color);
+}
+.back-w {
+    background-color: white;
+}
+.color-w {
+    color: white;
+}
+.back-blue {
+    background-color: var(--second-back_color);
+}
+/* position */
+.relative {
+    position: relative;
+} 
+/* padding and marging */
+.pt-100 {
+    padding-top: var(--padding);
+}
+.pb-100 {
+    padding-bottom: var(--padding);
+}
+.br-tl {
+    border-top-left-radius: 90px;
+}
+.br-tlr{
+    border-top-right-radius: 90px;
+}
+.br-bl {
+    border-bottom-left-radius: 90px;
+}
+.br-br {
+    border-bottom-right-radius: 90px;
+}
+.br {
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+.br-1 {
+    border: 1px solid rgba(211, 211, 211, 0.8);
+}
+.mt-15 {
+    margin-top: 15px;
+}
+.mt-10 {
+    margin-top: 10px;
+}
+.mt-30 {
+    margin-top: 30px;
+}
+.mt-50 {
+    margin-top: 50px;
+}
+/* transition */
+.transition {
+    transition: var(--transition);
+    -webkit-transition: var(--transition);
+    -moz-transition: var(--transition);
+    -ms-transition: var(--transition);
+    -o-transition: var(--transition);
+}
+/* gird */
+.d-grid {
+    display: grid;
+}
+@media (max-width:991px) {
+    .hid {
+        display: none;
+    }
+}
+@media (max-width:767px) {
+    .hid1 {
+        display: none;
+    }
+}
